@@ -1,4 +1,8 @@
 {
   "date": "2026-12-22",
-  "goneReportedIds": []
+  "goneReportedIds": [
+    "tokyo-20-6771:005030503",
+    "saitama-50-2530:000040503",
+    "saitama-50-3931:000040704"
+  ]
 }
