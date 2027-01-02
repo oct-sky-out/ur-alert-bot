@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-27T18:56:59+09:00",
+  "runAt": "2027-01-03T00:15:03+09:00",
   "priceMode": "rent_plus_fee",
   "maxPriceYen": 160000,
   "discountFilter": {
@@ -12,7 +12,6 @@
   "language": "ko",
   "matchedIds": [
     "tokyo-20-5250:000080204",
-    "tokyo-20-1780:000070708",
     "tokyo-20-6771:008030203",
     "tokyo-20-6771:006060602",
     "tokyo-20-6771:003030803",
@@ -21,7 +20,6 @@
     "tokyo-20-6771:008040101",
     "tokyo-20-0310:000610201",
     "tokyo-20-5360:000160805",
-    "tokyo-20-5970:000270204",
     "tokyo-20-5970:000260203",
     "saitama-50-2450:000530705",
     "saitama-50-2530:000070402",
@@ -49,55 +47,9 @@
       "totalPriceYen": 138400,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "2DK | 2階 | 近居割"
-    },
-    {
-      "id": "tokyo-20-5690:000021211",
-      "targetId": "tokyo-20-5690",
-      "targetUrl": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5690.html",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5690_room.html?JKSS=000021211",
-      "title": "晴海アイランド トリトンスクエアガーデンプラザ 2号棟1211号室",
-      "buildingName": "晴海アイランド トリトンスクエアガーデンプラザ",
-      "roomId": "000021211",
-      "discountSystems": [
-        "近居割"
-      ],
-      "rentBasis": "listed_rent",
-      "priceInquiryRequired": false,
-      "contactName": "こちらからはお部屋のお申込みはできませんのでご注意ください。",
-      "contactPhone": "03-3271-0611",
-      "rentYen": 221100,
-      "feeYen": 8000,
-      "totalPriceYen": 229100,
-      "isAvailable": true,
-      "isMatched": false,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
-      "parseStatus": "ok",
-      "parseMessage": "1LDK | 12階 | 近居割"
-    },
-    {
-      "id": "tokyo-20-1780:000070708",
-      "targetId": "tokyo-20-1780",
-      "targetUrl": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780.html",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000070708",
-      "title": "大島四丁目 7号棟708号室",
-      "buildingName": "大島四丁目",
-      "roomId": "000070708",
-      "discountSystems": [],
-      "rentBasis": "listed_rent",
-      "priceInquiryRequired": false,
-      "contactName": "こちらからはお部屋のお申込みはできませんのでご注意ください。",
-      "contactPhone": "03-5609-2688",
-      "rentYen": 97600,
-      "feeYen": 3900,
-      "totalPriceYen": 101500,
-      "isAvailable": true,
-      "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
-      "parseStatus": "ok",
-      "parseMessage": "2LDK | 7階 | URライト（1年定借）"
     },
     {
       "id": "tokyo-20-6771:008030203",
@@ -119,7 +71,7 @@
       "totalPriceYen": 126100,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "1LDK | 2階 | 近居割 | 近居割WIDE"
     },
@@ -143,7 +95,7 @@
       "totalPriceYen": 134300,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "2DK | 6階 | 近居割 | 近居割WIDE"
     },
@@ -167,7 +119,7 @@
       "totalPriceYen": 134800,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "2DK | 8階 | 近居割 | 近居割WIDE"
     },
@@ -191,7 +143,7 @@
       "totalPriceYen": 143200,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "1LDK | 2階 | 近居割 | 近居割WIDE"
     },
@@ -215,7 +167,7 @@
       "totalPriceYen": 151700,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "2LDK | 3階 | 近居割 | 近居割WIDE"
     },
@@ -239,33 +191,9 @@
       "totalPriceYen": 156000,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3DK | 1階 | 近居割 | 近居割WIDE"
-    },
-    {
-      "id": "tokyo-20-6771:005050705",
-      "targetId": "tokyo-20-6771",
-      "targetUrl": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771.html",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6771_room.html?JKSS=005050705",
-      "title": "ひばりが丘パークヒルズ 5-5号棟705号室",
-      "buildingName": "ひばりが丘パークヒルズ",
-      "roomId": "005050705",
-      "discountSystems": [
-        "近居割"
-      ],
-      "rentBasis": "listed_rent",
-      "priceInquiryRequired": false,
-      "contactName": "こちらからはお部屋のお申込みはできませんのでご注意ください。",
-      "contactPhone": "042-439-1301",
-      "rentYen": 176500,
-      "feeYen": 7000,
-      "totalPriceYen": 183500,
-      "isAvailable": true,
-      "isMatched": false,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
-      "parseStatus": "ok",
-      "parseMessage": "3LDK | 7階 | 近居割 | 近居割WIDE"
     },
     {
       "id": "tokyo-20-6771:005030901",
@@ -287,7 +215,7 @@
       "totalPriceYen": 185600,
       "isAvailable": true,
       "isMatched": false,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3LDK | 9階 | 近居割 | 近居割WIDE"
     },
@@ -311,7 +239,7 @@
       "totalPriceYen": 137100,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3LDK | 2階 | 近居割 | 近居割WIDE"
     },
@@ -335,33 +263,9 @@
       "totalPriceYen": 140950,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "1LDK | 8階 | 近居割 | 近居割WIDE"
-    },
-    {
-      "id": "tokyo-20-5970:000270204",
-      "targetId": "tokyo-20-5970",
-      "targetUrl": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5970.html",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5970_room.html?JKSS=000270204",
-      "title": "サンヴァリエ桜堤 27号棟204号室",
-      "buildingName": "サンヴァリエ桜堤",
-      "roomId": "000270204",
-      "discountSystems": [
-        "近居割"
-      ],
-      "rentBasis": "listed_rent",
-      "priceInquiryRequired": false,
-      "contactName": "こちらからはお部屋のお申込みはできませんのでご注意ください。",
-      "contactPhone": "0422-71-2851",
-      "rentYen": 143200,
-      "feeYen": 7000,
-      "totalPriceYen": 150200,
-      "isAvailable": true,
-      "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
-      "parseStatus": "ok",
-      "parseMessage": "1LDK | 2階 | 近居割 | 近居割WIDE"
     },
     {
       "id": "tokyo-20-5970:000260203",
@@ -383,7 +287,7 @@
       "totalPriceYen": 158100,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "1LDK | 2階 | 近居割 | 近居割WIDE"
     },
@@ -407,9 +311,33 @@
       "totalPriceYen": 165200,
       "isAvailable": true,
       "isMatched": false,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3DK | 6階 | 近居割 | 近居割WIDE"
+    },
+    {
+      "id": "tokyo-20-5970:000260502",
+      "targetId": "tokyo-20-5970",
+      "targetUrl": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5970.html",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5970_room.html?JKSS=000260502",
+      "title": "サンヴァリエ桜堤 26号棟502号室",
+      "buildingName": "サンヴァリエ桜堤",
+      "roomId": "000260502",
+      "discountSystems": [
+        "近居割"
+      ],
+      "rentBasis": "listed_rent",
+      "priceInquiryRequired": false,
+      "contactName": "こちらからはお部屋のお申込みはできませんのでご注意ください。",
+      "contactPhone": "0422-71-2851",
+      "rentYen": 163100,
+      "feeYen": 7000,
+      "totalPriceYen": 170100,
+      "isAvailable": true,
+      "isMatched": false,
+      "checkedAt": "2027-01-03T00:15:03+09:00",
+      "parseStatus": "ok",
+      "parseMessage": "2LDK | 5階 | 近居割 | 近居割WIDE"
     },
     {
       "id": "saitama-50-2450:000530705",
@@ -431,7 +359,7 @@
       "totalPriceYen": 129400,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3DK | 7階 | 近居割 | 近居割WIDE"
     },
@@ -455,7 +383,7 @@
       "totalPriceYen": 119900,
       "isAvailable": true,
       "isMatched": false,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3LDK | 3階 | 子育て割"
     },
@@ -479,7 +407,7 @@
       "totalPriceYen": 99400,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3DK | 4階 | 近居割"
     },
@@ -503,7 +431,7 @@
       "totalPriceYen": 105500,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3DK | 2階 | 近居割"
     },
@@ -525,14 +453,14 @@
       "totalPriceYen": 106400,
       "isAvailable": true,
       "isMatched": true,
-      "checkedAt": "2026-12-27T18:56:59+09:00",
+      "checkedAt": "2027-01-03T00:15:03+09:00",
       "parseStatus": "ok",
       "parseMessage": "3LDK | 5階 | フリレ１か月"
     }
   ],
   "diagnostics": {
-    "totalResults": 21,
-    "matchedCount": 16,
+    "totalResults": 18,
+    "matchedCount": 14,
     "parseFailureCount": 0,
     "structureChangeSuspected": false,
     "warnings": [],
